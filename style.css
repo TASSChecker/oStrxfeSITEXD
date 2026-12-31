@@ -25,3 +25,8 @@ dialog{width:min(560px,92vw);border-radius:20px;padding:32px;background:#1f1b30;
 @media(max-width:980px){.tags .boost{font-size:10px;padding:3px 6px}.tags{gap:5px}.tags span{font-size:11px;line-height:18px;padding:3px 7px}.pack .glint:first-of-type{top:29%;right:29%}}
 @media(max-width:520px){.tags .boost{font-size:9px;padding:2px 6px}.tags span{font-size:10px;padding:2px 6px}.pack .blade{top:39%;max-width:108px}.first .blade{max-width:123px;top:39%}.pack .glint:first-of-type{top:26%;right:30%}.note{font-size:12px}}
 @media(max-width:380px){.tags .boost{padding:1px 5px;font-size:8.5px}.tags span{font-size:9px;padding:1px 5px}.tags{gap:4px}.boost svg{width:9px}.tags .boost{gap:2px}}
+
+/* Classic & Ranked */
+.classic{--card: url(competitive-day.webp);--ink:#17222d;--accent:#d9ecf4;--dark:#17212c;--mid:#223642df;--light:#b7deed}.ranked{--card:url(competitive-day.webp);--ink:#17222d;--accent:#c7dff0;--dark:#101b2a;--mid:#1d3044df;--light:#a0cae8}.pack.classic:after,.pack.ranked:after{background:linear-gradient(90deg,var(--dark) 6%,var(--mid) 48%,#18263c35 100%),linear-gradient(0deg,var(--dark),transparent 80%)}.pack.classic p,.pack.ranked p{max-width:72%} #preview.classic #panorama,#preview.ranked #panorama{background:#131e2b}#preview [hidden]{display:none!important}.tags{flex-wrap:wrap}
+
+#particle-preview h3{font-size:14px;margin:0 0 8px;color:#c9daea;letter-spacing:0}#particles{width:100%;border-radius:10px;margin:0 0 18px}.classic .glint,.ranked .glint{background:#e1f1f5}.classic .blade,.ranked .blade{image-rendering:pixelated}

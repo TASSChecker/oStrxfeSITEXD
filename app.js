@@ -65,20 +65,29 @@ all('dialog').forEach(d=>{
 });
 $('.done').onclick=()=>install.close();
 function showPack(card){
- const id=card.dataset.id,isCalmy=id==='calmy';
+ const id=card.dataset.id,isCalmy=id==='calmy',singlePreview=id==='classic'||id==='ranked';
  $('#pack-title').textContent=card.querySelector('h3').textContent;
- $('#details').textContent=isCalmy?'16x + 256x · Ванильные блоки, три неба и золотые частицы в виде звёзд.':'64x · Голубой градиент, узкие мечи, анимированный фаербол и два неба.';
- $('#gear').src=''+id+'-gear.webp';preview.className=id;
- const buttons=$('.skies');buttons.replaceChildren();
+ const benchmark=$('#benchmark'),gear=$('#gear'),buttons=$('.skies'),particles=$('#particles'),particlePreview=$('#particle-preview');
+ benchmark.hidden=singlePreview;gear.hidden=false;buttons.hidden=false;buttons.replaceChildren();preview.className=id;
+ particlePreview.hidden=!singlePreview;
+ if(singlePreview){
+  particles.src=id+'-particles.webp';particles.alt='Критические частицы — '+$('#pack-title').textContent;
+  $('#details').textContent=id==='classic'?'64x · Спокойная холодная палитра и мягкие частицы. Оптимизированные статические текстуры; прирост FPS пока не измерен.':'64x · Нейтральная голубовато-белая палитра и выразительные частицы для PvP. Оптимизированные статические текстуры; прирост FPS пока не измерен.';
+ }else{
+  particles.removeAttribute('src');
+  $('#details').textContent=isCalmy?'16x + 256x · Ванильные блоки, три неба и золотые частицы в виде звёзд.':'64x · Голубой градиент, узкие мечи, анимированный фаербол и два неба.';
+ }
+ const asset=singlePreview?'competitive':id;
+ gear.src=asset+'-gear.webp';gear.alt=singlePreview?'Мечи, кирка, лук, золотое яблоко и эндер-жемчуг':'Мечи, кирка, фаербол, золотое яблоко и эндер-жемчуг';
  for(const [key,value] of Object.entries({morning:'Утро',day:'День',night:'Ночь'})){
-  if(!isCalmy&&key==='morning')continue;
+  if(!isCalmy&&!singlePreview&&key==='morning')continue;
   const btn=document.createElement('button');btn.textContent=value;buttons.append(btn);
   btn.onclick=()=>{
-   const img=$('#panorama img');img.src=''+id+'-'+key+'.webp';img.alt=value+' — '+$('#pack-title').textContent;
+   const img=$('#panorama img');img.src=asset+'-'+key+'.webp';img.alt=value+' — '+$('#pack-title').textContent;
    [...buttons.children].forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))
   };
  }
- buttons.children[isCalmy?1:0].click();
+ buttons.children[(isCalmy||singlePreview)?1:0].click();
  $('.bottom').replaceChildren(card.querySelector('.download').cloneNode(true));
  preview.showModal()
 }
