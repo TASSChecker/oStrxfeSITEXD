@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru" data-mode="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oStrxfe SITE — Ресурс-паки для BedWars</title>
+<meta name="theme-color" content="#100e1a">
+<meta name="description" content="Скачать calmy by ostrxfe и oStrxfe first pacck для Minecraft Java 1.8.9. Посмотри небо и предметы каждого пака.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="sky.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.1"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="youtube" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M23 7.1a3 3 0 0 0-2.1-2.2C19 4.35 12 4.35 12 4.35s-7 0-8.9.55A3 3 0 0 0 1 7.1a30 30 0 0 0 0 9.8 3 3 0 0 0 2.1 2.2c1.9.55 8.9.55 8.9.55s7 0 8.9-.55a3 3 0 0 0 2.1-2.2 30 30 0 0 0 0-9.8ZM10 8.7l5.8 3.3-5.8 3.3Z"/></symbol>
+<symbol id="telegram" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M21.7 3.2c-.3-.3-.9-.4-1.5-.2L2.3 10.1c-1.6.7-1.6 1.6-.3 2l4.6 1.4 10.3-6.4c.55-.33.95-.15.5.25l-8.1 7.4-.3 4.5c.5 0 .7-.2 1-.5l2.2-2.1 4.7 3.5c.9.5 1.6.2 1.8-.9L22 4.8c.1-.7.1-1.3-.3-1.6Z"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2Zm0 0v15"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="mark.svg" alt="" width="34" height="34">oStrxfe <span>SITE</span></a>
+<nav><a href="#packs">Ресурс-паки</a><button data-install>Как установить</button></nav>
+<div class="social">
+<a href="https://www.youtube.com/@oStrxfe" aria-label="YouTube oStrxfe" target="_blank" rel="noopener"><svg><use href="#youtube"/></svg></a>
+<a href="https://t.me/ostrxfechannel" aria-label="Telegram oStrxfe" target="_blank" rel="noopener"><svg><use href="#telegram"/></svg></a>
+</div>
+<div class="mode">
+<button id="mode" aria-label="Время суток для скина" aria-expanded="false" aria-controls="times"><svg><use href="#clock"/></svg><span>Авто</span><svg><use href="#chev"/></svg></button>
+<div id="times" hidden>
+<button data-set="auto" aria-pressed="true"><svg><use href="#clock"/></svg>Авто</button>
+<button data-set="day" aria-pressed="false"><svg><use href="#sun"/></svg>День</button>
+<button data-set="night" aria-pressed="false"><svg><use href="#moon"/></svg>Ночь</button>
+</div></div>
+</div></header>
+<main>
+<section class="hero" aria-label="oStrxfe SITE">
+<div class="land"></div>
+<div class="wrap scene">
+<div class="intro">
+<p class="version"><i></i>Minecraft Java <b>1.8.9</b></p>
+<h1><img src="title.svg" alt="oStrxfe"><i class="glint"></i><i class="glint"></i></h1>
+<p class="tagline">Авторские ресурс-паки для BedWars</p>
+<a class="cta" href="#packs">Выбрать пак<svg><use href="#down"/></svg></a>
+</div>
+<div class="actor">
+<svg class="duelist" viewBox="0 0 190 210" aria-hidden="true"><g fill="#140e23" stroke="#24132e" stroke-width="2">
+<path d="M84 33 103 20 123 31 130 54 116 71 116 77 145 99 161 108 154 122 129 111 117 101 123 138 144 174 158 187 155 194 134 194 101 146 86 165 80 192 53 198 52 189 63 181 66 153 85 122 82 99 64 115 38 114 38 102 57 99 73 79 92 71 93 66 82 60Z"/>
+<path d="M94 61 85 80 68 87 76 90 60 99 56 136 42 152 58 147 51 171 87 143 108 87 128 90 117 68Z"/>
+<path d="M42 111 18 43 23 22 32 40 49 103 61 96 63 101 51 110 58 130 51 133 43 112 27 112 26 106Z"/>
+<path d="M106 27 122 8 118 26 142 15 127 36 133 51 116 46Z"/>
+</g><path fill="#ffda76" d="m89 47 13 3-10 3Z"/></svg>
+<button id="avatar" aria-label="Перетащить oStrxfe или показать силуэт с мечом" aria-describedby="hint"><img src="ostrxfe.webp" draggable="false" alt="oStrxfe в смокинге с бабочкой и серебряными часами" fetchpriority="high"></button>
+<div class="hint" id="hint"><svg viewBox="0 0 72 43" aria-hidden="true"><path d="M70 32C42 37 21 32 7 6M5 22 6 5 24 9"/></svg>Перетащи меня</div>
+</div>
+</div>
+</section>
+<section class="wrap collection" id="packs">
+<div class="section-top"><h2><svg aria-hidden="true" viewBox="0 0 32 32" class="chest"><path fill="#4a301e" d="M1 6h30v22H1z"/><path fill="#ffcf60" d="M3 5h26v8H3z"/><path fill="#a95226" d="M3 16h26v10H3z"/><path fill="#ed9436" d="M3 16h22v8H3zM3 10h26v3H3z"/><path fill="#ffe797" d="M3 5h26v2H3zM3 16h2v8H3z"/><path fill="#291a29" d="M12 11h8v10h-8z"/><path fill="#fffce1" d="M14 12h4v7h-4z"/></svg>Ресурс-паки</h2><button data-install><svg><use href="#book"/></svg>Как установить</button></div>
+<div class="grid">
+<article class="pack calmy" data-id="calmy">
+<img class="blade" src="gold.png" alt=""><i class="glint"></i><i class="glint"></i>
+<div class="tags"><span>16x + 256x</span><span>1.8.9</span><span class="boost" title="Цель оптимизации, без замеров"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 0 2 9h5l-1 7 8-10H9l2-6Z"/></svg>≈200 FPS BOOST*</span></div>
+<h3>calmy <small>by ostrxfe</small></h3>
+<p>Медовое небо и золотые звёзды</p>
+<div class="actions"><a class="download" href="calmy-by-ostrxfe.zip" download><svg><use href="#save"/></svg>Скачать<span>4,7 МБ</span></a><button class="view" aria-label="Просмотр calmy" title="Просмотр"><svg><use href="#eye"/></svg></button></div>
+</article>
+<article class="pack first" data-id="first">
+<img class="blade" src="ice.png" alt=""><i class="glint"></i><i class="glint"></i>
+<div class="tags"><span>64x</span><span>1.8.9</span><span class="boost" title="Цель оптимизации, без замеров"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 0 2 9h5l-1 7 8-10H9l2-6Z"/></svg>≈200 FPS BOOST*</span></div>
+<h3>oStrxfe first pacck</h3>
+<p>Ледяные клинки и сиреневые облака</p>
+<div class="actions"><a class="download" href="oStrxfe-first-pacck.zip" download><svg><use href="#save"/></svg>Скачать<span>6,7 МБ</span></a><button class="view" aria-label="Просмотр oStrxfe first pacck" title="Просмотр"><svg><use href="#eye"/></svg></button></div>
+</article>
+</div><p class="note">* Цель оптимизации. Прирост FPS не измерялся и зависит от компьютера и настроек игры.</p></section>
+</main>
+<footer class="wrap"><span>© oStrxfe SITE</span><span>with love <span class="heart">♥</span></span></footer>
+<dialog id="install" aria-labelledby="install-title">
+<button class="close" aria-label="Закрыть"><svg><use href="#x"/></svg></button>
+<h2 id="install-title">Как установить</h2>
+<ol><li>Скачай ZIP выбранного пака. Распаковывать его не нужно.</li><li>В Minecraft Java 1.8.9 открой «Настройки» → «Пакеты ресурсов» → «Открыть папку».</li><li>Перенеси ZIP в эту папку. Вернись в игру, выбери пак и нажми «Готово».</li></ol>
+<p>Для смены неба включи Custom Sky в настройках качества OptiFine. На серверах с фиксированным временем видно одно небо.</p>
+<button class="cta done">Понятно</button>
+</dialog>
+<dialog id="preview" aria-labelledby="pack-title">
+<button class="close" aria-label="Закрыть"><svg><use href="#x"/></svg></button>
+<h2 id="pack-title"></h2>
+<div id="panorama"><img alt="Панорама неба"></div><div class="skies"></div>
+<img id="gear" alt="Мечи, кирка, фаербол, золотое яблоко и эндер-жемчуг">
+<p id="details"></p><p class="estimate"><span class="boost" title="Цель оптимизации, без замеров"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 0 2 9h5l-1 7 8-10H9l2-6Z"/></svg>≈200 FPS BOOST*</span> Цель оптимизации. Прирост не измерялся.</p>
+<div class="bottom"></div>
+</dialog>
+</body></html>
