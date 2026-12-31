@@ -67,14 +67,15 @@ $('.done').onclick=()=>install.close();
 function showPack(card){
  const id=card.dataset.id,isCalmy=id==='calmy',singlePreview=id==='classic';
  $('#pack-title').textContent=card.querySelector('h3').textContent;
- const benchmark=$('#benchmark'),gear=$('#gear'),buttons=$('.skies'),particles=$('#particles'),particlePreview=$('#particle-preview');
+ const benchmark=$('#benchmark'),gear=$('#gear'),buttons=$('.skies'),particles=$('#particles'),particlePreview=$('#particle-preview'),blockPreview=$('#block-preview'),blocks=$('#blocks');
  benchmark.hidden=singlePreview;gear.hidden=false;buttons.hidden=false;buttons.replaceChildren();preview.className=id;
- particlePreview.hidden=!singlePreview;
+ particlePreview.hidden=!singlePreview;blockPreview.hidden=!singlePreview;
  if(singlePreview){
+  blocks.src='classic-blocks.webp';blocks.alt='Текстуры блоков из Classic';
   particles.src=id+'-particles.webp';particles.alt='Критические частицы — '+$('#pack-title').textContent;
-  $('#details').textContent='64x · Спокойная холодная палитра, мягкие облака и частицы. Оптимизированные статические текстуры; прирост FPS пока не измерен.';
+  $('#details').textContent='64x · В холодной палитре переработаны все 373 текстуры блоков и 227 текстур предметов, а также 42 GUI-текстуры, броня, частицы и большинство сущностей. Три неба 1024x на сторону (OptiFine). Шрифт остаётся ванильным. Прирост FPS пока не измерен.';
  }else{
-  particles.removeAttribute('src');
+  particles.removeAttribute('src');blocks.removeAttribute('src');
   $('#details').textContent=isCalmy?'16x + 256x · Ванильные блоки, три неба и золотые частицы в виде звёзд.':'64x · Голубой градиент, узкие мечи, анимированный фаербол и два неба.';
  }
  const asset=singlePreview?'competitive':id;

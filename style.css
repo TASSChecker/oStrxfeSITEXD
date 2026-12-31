@@ -32,3 +32,5 @@ dialog{width:min(560px,92vw);border-radius:20px;padding:32px;background:#1f1b30;
 #particle-preview h3{font-size:14px;margin:0 0 8px;color:#c9daea;letter-spacing:0}#particles{width:100%;border-radius:10px;margin:0 0 18px}.classic .glint{background:#e1f1f5}.classic .blade{image-rendering:pixelated}
 
 @media(min-width:701px){.grid>.pack:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 24px)/2);justify-self:center}}@media(min-width:701px) and (max-width:1120px){.grid>.pack:last-child:nth-child(odd){width:calc((100% - 16px)/2)}}
+
+#block-preview h3{font-size:14px;margin:0 0 8px;color:#c9daea;letter-spacing:0}#blocks{width:100%;border-radius:10px;margin:0 0 18px}

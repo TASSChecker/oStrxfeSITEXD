@@ -15,8 +15,9 @@
 
 - `calmy-by-ostrxfe.zip` — calmy by ostrxfe, 16x + 256x.
 - `oStrxfe-first-pacck.zip` — oStrxfe first pacck, 64x.
-- `classic-by-ostrxfe-64x.zip` — Classic by oStrxfe, 64x.
+- `classic-by-ostrxfe-64x.zip` — Classic by oStrxfe, 64x, 373/373 текстуры блоков, 227/227 предметов, 42/43 GUI, 141/142 сущностей, 821 PNG всего. Шрифты ванильные; запуск в Minecraft и FPS не проверены.
 - `competitive-*.webp`, `competitive-sword.png` — панорамы и предметы Classic из самого ZIP.
+- `classic-blocks.webp` — реальные образцы текстур блоков Classic.
 - `classic-particles.webp` — превью критических частиц Classic.
 - Файлы WebP, PNG и SVG — иллюстрации для сайта и превью из паков.
 - Шрифты WOFF — Manrope и Caveat с лицензиями SIL Open Font License.
