@@ -65,14 +65,14 @@ all('dialog').forEach(d=>{
 });
 $('.done').onclick=()=>install.close();
 function showPack(card){
- const id=card.dataset.id,isCalmy=id==='calmy',singlePreview=id==='classic'||id==='ranked';
+ const id=card.dataset.id,isCalmy=id==='calmy',singlePreview=id==='classic';
  $('#pack-title').textContent=card.querySelector('h3').textContent;
  const benchmark=$('#benchmark'),gear=$('#gear'),buttons=$('.skies'),particles=$('#particles'),particlePreview=$('#particle-preview');
  benchmark.hidden=singlePreview;gear.hidden=false;buttons.hidden=false;buttons.replaceChildren();preview.className=id;
  particlePreview.hidden=!singlePreview;
  if(singlePreview){
   particles.src=id+'-particles.webp';particles.alt='Критические частицы — '+$('#pack-title').textContent;
-  $('#details').textContent=id==='classic'?'64x · Спокойная холодная палитра и мягкие частицы. Оптимизированные статические текстуры; прирост FPS пока не измерен.':'64x · Нейтральная голубовато-белая палитра и выразительные частицы для PvP. Оптимизированные статические текстуры; прирост FPS пока не измерен.';
+  $('#details').textContent='64x · Спокойная холодная палитра, мягкие облака и частицы. Оптимизированные статические текстуры; прирост FPS пока не измерен.';
  }else{
   particles.removeAttribute('src');
   $('#details').textContent=isCalmy?'16x + 256x · Ванильные блоки, три неба и золотые частицы в виде звёзд.':'64x · Голубой градиент, узкие мечи, анимированный фаербол и два неба.';
