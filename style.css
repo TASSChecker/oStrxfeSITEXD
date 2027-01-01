@@ -34,3 +34,11 @@ dialog{width:min(560px,92vw);border-radius:20px;padding:32px;background:#1f1b30;
 @media(min-width:701px){.grid>.pack:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 24px)/2);justify-self:center}}@media(min-width:701px) and (max-width:1120px){.grid>.pack:last-child:nth-child(odd){width:calc((100% - 16px)/2)}}
 
 #block-preview h3{font-size:14px;margin:0 0 8px;color:#c9daea;letter-spacing:0}#blocks{width:100%;border-radius:10px;margin:0 0 18px}
+
+.ranked{--card:url(ranked-day.webp);--ink:#0a2943;--accent:#94edff;--dark:#0d2343;--mid:#163969d9;--light:#68f4ff}
+.pack.ranked:after{background:linear-gradient(90deg,var(--dark),var(--mid) 46%,#14376c15),linear-gradient(0deg,#091c39bf,transparent 70%)}
+.ranked .blade,.ranked #gear,.ranked #blocks,.ranked #particles{image-rendering:pixelated}
+.ranked .glint{background:#e6ffff}
+.ranked #gear{display:block;width:100%;border-radius:10px;background:#121b2e}
+.pack.ranked p{max-width:74%}
+#ranked{scroll-margin-top:95px}

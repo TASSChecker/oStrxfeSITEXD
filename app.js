@@ -65,12 +65,19 @@ all('dialog').forEach(d=>{
 });
 $('.done').onclick=()=>install.close();
 function showPack(card){
- const id=card.dataset.id,isCalmy=id==='calmy',singlePreview=id==='classic';
+ const id=card.dataset.id,isCalmy=id==='calmy',singlePreview=id==='classic',ranked=id==='ranked';
  $('#pack-title').textContent=card.querySelector('h3').textContent;
  const benchmark=$('#benchmark'),gear=$('#gear'),buttons=$('.skies'),particles=$('#particles'),particlePreview=$('#particle-preview'),blockPreview=$('#block-preview'),blocks=$('#blocks');
- benchmark.hidden=singlePreview;gear.hidden=false;buttons.hidden=false;buttons.replaceChildren();preview.className=id;
- particlePreview.hidden=!singlePreview;blockPreview.hidden=!singlePreview;
- if(singlePreview){
+ benchmark.hidden=singlePreview||ranked;gear.hidden=false;buttons.hidden=false;buttons.replaceChildren();preview.className=id;
+ particlePreview.hidden=!singlePreview&&!ranked;blockPreview.hidden=!singlePreview&&!ranked;
+ $('#block-preview h3').textContent=ranked?'Как броня сидит на скине':'Блоки и материалы';
+ if(ranked){
+  blocks.src='ranked-armor.webp';
+  blocks.alt='Схема спереди. Смокинг без брони, с железной, алмазной, золотой и кольчужной бронёй';
+  particles.src='ranked-particles.webp';
+  particles.alt='Обычный и магический критический удар';
+  $('#details').textContent='Предметы 16×16 и пять однослойных мечей 64×64 стандартной длины. Шлем оставляет лицо открытым, а сквозь нагрудник виден скин. Блоки стандартные. Для смены неба включи Custom Sky в OptiFine.';
+ }else if(singlePreview){
   blocks.src='classic-blocks.webp';blocks.alt='Текстуры блоков из Classic';
   particles.src=id+'-particles.webp';particles.alt='Критические частицы — '+$('#pack-title').textContent;
   $('#details').textContent='64x · В холодной палитре переработаны все 373 текстуры блоков и 227 текстур предметов, а также 42 GUI-текстуры, броня, частицы и большинство сущностей. Три неба 1024x на сторону (OptiFine). Шрифт остаётся ванильным. Прирост FPS пока не измерен.';
@@ -79,16 +86,16 @@ function showPack(card){
   $('#details').textContent=isCalmy?'16x + 256x · Ванильные блоки, три неба и золотые частицы в виде звёзд.':'64x · Голубой градиент, узкие мечи, анимированный фаербол и два неба.';
  }
  const asset=singlePreview?'competitive':id;
- gear.src=asset+'-gear.webp';gear.alt=singlePreview?'Мечи, кирка, лук, золотое яблоко и эндер-жемчуг':'Мечи, кирка, фаербол, золотое яблоко и эндер-жемчуг';
+ gear.src=asset+'-gear.webp';gear.alt=ranked?'Пять мечей, инструменты, лук, яблоко, фаербол, жемчуг и броня':singlePreview?'Мечи, кирка, лук, золотое яблоко и эндер-жемчуг':'Мечи, кирка, фаербол, золотое яблоко и эндер-жемчуг';
  for(const [key,value] of Object.entries({morning:'Утро',day:'День',night:'Ночь'})){
-  if(!isCalmy&&!singlePreview&&key==='morning')continue;
+  if(!isCalmy&&!singlePreview&&!ranked&&key==='morning')continue;
   const btn=document.createElement('button');btn.textContent=value;buttons.append(btn);
   btn.onclick=()=>{
    const img=$('#panorama img');img.src=asset+'-'+key+'.webp';img.alt=value+' — '+$('#pack-title').textContent;
    [...buttons.children].forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))
   };
  }
- buttons.children[(isCalmy||singlePreview)?1:0].click();
+ buttons.children[(isCalmy||singlePreview||ranked)?1:0].click();
  $('.bottom').replaceChildren(card.querySelector('.download').cloneNode(true));
  preview.showModal()
 }

@@ -1,6 +1,6 @@
 # oStrxfe SITE
 
-Сайт трёх ресурс-паков для Minecraft Java 1.8.9 BedWars. Сборка не требуется.
+Сайт четырёх ресурс-паков для Minecraft Java 1.8.9 BedWars. Сборка не требуется.
 
 Откройте `index.html` локально или выберите в **Settings → Pages → Deploy from a branch** ветку с сайтом и папку **/(root)**.
 
@@ -16,10 +16,12 @@
 - `calmy-by-ostrxfe.zip` — calmy by ostrxfe, 16x + 256x.
 - `oStrxfe-first-pacck.zip` — oStrxfe first pacck, 64x.
 - `classic-by-ostrxfe-64x.zip` — Classic by oStrxfe, 64x, 373/373 текстуры блоков, 227/227 предметов, 42/43 GUI, 141/142 сущностей, 821 PNG всего. Шрифты ванильные; запуск в Minecraft и FPS не проверены.
+- `Ranked-by-oStrxfe.zip` — Ranked by oStrxfe. 222 иконки 16×16 и 5 однослойных мечей 64×64, открытая броня, стандартные блоки, три неба для OptiFine Custom Sky. Шрифты стандартные. Проверены файлы ZIP, в игре не тестировалось.
+- `ranked-*.webp` и `ranked-sword.png` — превью предметов, брони, частиц и неба Ranked.
 - `competitive-*.webp`, `competitive-sword.png` — панорамы и предметы Classic из самого ZIP.
 - `classic-blocks.webp` — реальные образцы текстур блоков Classic.
 - `classic-particles.webp` — превью критических частиц Classic.
 - Файлы WebP, PNG и SVG — иллюстрации для сайта и превью из паков.
 - Шрифты WOFF — Manrope и Caveat с лицензиями SIL Open Font License.
 
-Отметка «≈200 FPS BOOST» — ориентир для коллекции. По замеру oStrxfe: 1800 FPS без ресурс-пака и 2100 FPS с ним. Прирост в этом тесте: +300 FPS (+16,7%). Автор не указал конкретный пак и условия: результат не подтверждает такой прирост у обоих паков или на другом ПК. У Classic пока нет замеров прироста FPS.
+Отметка «≈200 FPS BOOST» — ориентир для коллекции. По замеру oStrxfe: 1800 FPS без ресурс-пака и 2100 FPS с ним. Прирост в этом тесте: +300 FPS (+16,7%). Автор не указал конкретный пак и условия: результат не подтверждает такой прирост у обоих паков или на другом ПК. У Classic и Ranked пока нет замеров прироста FPS.
