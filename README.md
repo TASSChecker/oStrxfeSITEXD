@@ -16,7 +16,7 @@
 - `calmy-by-ostrxfe.zip` — calmy by ostrxfe, 16x + 256x.
 - `oStrxfe-first-pacck.zip` — oStrxfe first pacck, 64x.
 - `classic-by-ostrxfe-64x.zip` — Classic by oStrxfe, 64x, 373/373 текстуры блоков, 227/227 предметов, 42/43 GUI, 141/142 сущностей, 821 PNG всего. Шрифты ванильные; запуск в Minecraft и FPS не проверены.
-- `Ranked-by-oStrxfe.zip` — Ranked by oStrxfe. 222 иконки 16×16 и 5 однослойных мечей 64×64, открытая броня, стандартные блоки, три неба для OptiFine Custom Sky. Шрифты стандартные. Проверены файлы ZIP, в игре не тестировалось.
+- `Ranked-by-oStrxfe.zip` — Ranked by oStrxfe с плашкой FPS BOOST. 222 иконки 16×16 и 5 однослойных мечей 64×64, открытая броня, стандартные блоки, три неба для OptiFine Custom Sky. Сторона грани неба уменьшена с 512 до 256 пикселей. На переходах видно максимум два слоя. В файле mcpatcher/color.properties задано clouds=off. Число пикселей во всех PNG в архиве снизилось с 8 401 728 до 4 475 968 (−46,7%). Это характеристика текстур. Замеров частоты кадров для Ranked нет. Шрифты стандартные. Проверены файлы ZIP, в игре не тестировалось.
 - `ranked-*.webp` и `ranked-sword.png` — превью предметов, брони, частиц и неба Ranked.
 - `competitive-*.webp`, `competitive-sword.png` — панорамы и предметы Classic из самого ZIP.
 - `classic-blocks.webp` — реальные образцы текстур блоков Classic.

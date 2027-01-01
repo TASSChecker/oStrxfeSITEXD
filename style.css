@@ -35,10 +35,12 @@ dialog{width:min(560px,92vw);border-radius:20px;padding:32px;background:#1f1b30;
 
 #block-preview h3{font-size:14px;margin:0 0 8px;color:#c9daea;letter-spacing:0}#blocks{width:100%;border-radius:10px;margin:0 0 18px}
 
-.ranked{--card:url(ranked-day.webp);--ink:#0a2943;--accent:#94edff;--dark:#0d2343;--mid:#163969d9;--light:#68f4ff}
+.ranked{--card:url(ranked-day.webp?v=fps1);--ink:#0a2943;--accent:#94edff;--dark:#0d2343;--mid:#163969d9;--light:#68f4ff}
 .pack.ranked:after{background:linear-gradient(90deg,var(--dark),var(--mid) 46%,#14376c15),linear-gradient(0deg,#091c39bf,transparent 70%)}
 .ranked .blade,.ranked #gear,.ranked #blocks,.ranked #particles{image-rendering:pixelated}
 .ranked .glint{background:#e6ffff}
 .ranked #gear{display:block;width:100%;border-radius:10px;background:#121b2e}
 .pack.ranked p{max-width:74%}
 #ranked{scroll-margin-top:95px}
+
+#ranked-boost{padding:12px 14px;margin-bottom:12px;background:#122f33;border:1px solid #98e9bd40;border-radius:12px;color:#d3ece8}#ranked-boost .boost{font-weight:800;margin-right:5px;font-size:12px}

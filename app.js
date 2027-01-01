@@ -68,6 +68,7 @@ function showPack(card){
  const id=card.dataset.id,isCalmy=id==='calmy',singlePreview=id==='classic',ranked=id==='ranked';
  $('#pack-title').textContent=card.querySelector('h3').textContent;
  const benchmark=$('#benchmark'),gear=$('#gear'),buttons=$('.skies'),particles=$('#particles'),particlePreview=$('#particle-preview'),blockPreview=$('#block-preview'),blocks=$('#blocks');
+ $('#ranked-boost').hidden=!ranked;
  benchmark.hidden=singlePreview||ranked;gear.hidden=false;buttons.hidden=false;buttons.replaceChildren();preview.className=id;
  particlePreview.hidden=!singlePreview&&!ranked;blockPreview.hidden=!singlePreview&&!ranked;
  $('#block-preview h3').textContent=ranked?'Как броня сидит на скине':'Блоки и материалы';
@@ -91,7 +92,7 @@ function showPack(card){
   if(!isCalmy&&!singlePreview&&!ranked&&key==='morning')continue;
   const btn=document.createElement('button');btn.textContent=value;buttons.append(btn);
   btn.onclick=()=>{
-   const img=$('#panorama img');img.src=asset+'-'+key+'.webp';img.alt=value+' — '+$('#pack-title').textContent;
+   const img=$('#panorama img');img.src=asset+'-'+key+'.webp'+(ranked?'?v=fps1':'');img.alt=value+' — '+$('#pack-title').textContent;
    [...buttons.children].forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))
   };
  }
